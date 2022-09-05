@@ -9,6 +9,7 @@ https://bitbucket.org/tgrassi/prizmo_test/src/master/README.md
 
 ---
 Steps to run a PLUTO+PRIZMO test case:
+- compile PRIZMO
 - copy the fortran .f90 and .f files from the main PRIZMO directory to the local directory
 - copy the runtime_data directory from the main PRIZMO directory to the local directory
 - add in the makefile the following line:
