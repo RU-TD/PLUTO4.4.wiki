@@ -21,4 +21,4 @@ Steps to run a PLUTO+PRIZMO test case:
    - FC       = ifort
    - FFLAGS   = -O3 -xHost
 - make
-- pluto (or mpirun -np 8 ./pluto to run it in parallel on 8 processors)
+- ./pluto (or mpirun -np 8 ./pluto to run it in parallel on 8 processors)
